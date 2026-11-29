@@ -8,15 +8,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 20 November 2026 - To: 27 November 2026
+From: 21 November 2026 - To: 28 November 2026
 
-Total Time: 6 hrs 16 mins
+Total Time: 4 hrs 22 mins
 
-Go      4 hrs 37 mins         ██████████████████░░░░░░░   72.31 %
-TeX     1 hr 1 min            ████░░░░░░░░░░░░░░░░░░░░░   15.97 %
-Java    34 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   08.93 %
-Other   6 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.75 %
-Bash    3 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.01 %
+Go     4 hrs 18 mins         ████████████████████████▓   98.47 %
+Bash   3 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.47 %
+Roff   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 %
 ```
 
 <!--END_SECTION:waka-->
