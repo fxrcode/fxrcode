@@ -8,12 +8,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 22 November 2026 - To: 29 November 2026
+From: 24 November 2026 - To: 01 December 2026
 
-Total Time: 3 hrs 18 mins
+Total Time: 2 hrs 48 mins
 
-Go     3 hrs 17 mins         █████████████████████████   99.92 %
-Roff   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 %
+Python       1 hr 31 mins          █████████████░░░░░░░░░░░░   52.12 %
+Go           49 mins               ███████░░░░░░░░░░░░░░░░░░   28.24 %
+Git Config   14 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.25 %
+Other        5 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.29 %
+Markdown     5 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.91 %
 ```
 
 <!--END_SECTION:waka-->
