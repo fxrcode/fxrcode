@@ -1,6 +1,6 @@
 ### Hi there 👋
 <!-- * Daily Meditation via Leetcode/Competitive-Programming. -->
-* Focus on OS/Database Kernel, Cloud/Distributed System, Literature.
+* Focus on AI infra.
 
 -------
 
