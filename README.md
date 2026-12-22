@@ -1,6 +1,6 @@
 ### Hi there 👋
 <!-- * Daily Meditation via Leetcode/Competitive-Programming. -->
-* Focus on AI infra, and HoTT
+* Focus on AI infra, and Abstract Algebra/Category
 
 -------
 
